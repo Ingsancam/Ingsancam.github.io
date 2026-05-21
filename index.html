@@ -1,0 +1,99 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Kairós Funeraria | Acompañamiento y Paz</title>
+    
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <img id="imagen-fondo" src="fondo_funeraria.png" alt="Fondo Kairós Funeraria">
+    <div class="capa-oscura"></div>
+
+    <button id="btn-menu" aria-label="Abrir menú">
+        <span class="linea"></span>
+        <span class="linea"></span>
+        <span class="linea"></span>
+    </button>
+
+    <nav id="menu-desplegable">
+        <ul>
+            <li><a href="#nosotros" class="link-menu">Nosotros</a></li>
+            <li><a href="#promociones" class="link-menu">Promociones</a></li>
+            <li><a href="#servicios" class="link-menu">Servicios</a></li>
+            <li><a href="#ubicacion" class="link-menu">Ubicación</a></li>
+            <li><a href="#contacto" class="link-menu">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header class="pantalla-completa">
+        <div class="contenido-centrado">
+            <img id="imagen-logo" src="logo_kairos.png" alt="logo kairos">
+            <p class="subtitulo">TODO TIENE SU TIEMPO Y TODO LO QUE SE QUIERE DEBAJO DEL CIELO TIENE SU HORA</p>
+        </div>
+    </header>
+
+
+    <main>
+
+        <section id="nosotros" class="revelar">
+            <h2>Quiénes Somos</h2>
+            <p>En Kairos Agencia Funeraria contamos con paquetes económicos,  estamos ubicados en Xochimilco, Ciudad de México.
+               Destacamos como una empresa con aliados estratégicos en busca de innovar y dar la mejor relación de calidad y precio a nuestros clientes. Somos un negocio dedicado a brindar servicios funerarios con 10 años de experiencia en el ramo, damos asesorías sobre cómo despedir a un ser querido.
+               En Kairos Agencia Funeraria contamos con un equipo que busca ayudar a enfrentar lo difícil que representa el fallecimiento de una persona cercana a nosotros, queremos que puedas afrontar con la mayor tranquilidad este proceso.</p>
+        </section>
+        
+        <section id="promociones" class="revelar">
+    <h2>Promociones</h2>
+    <p>Pregunta por nuestros planes de previsión con facilidades de pago.</p>
+    <div class="contenedor-promos">
+        <img src="promocion.jpeg" alt="promo1 kairos" class="imagen-promo">
+        <img src="promocion2.jpg" alt="promo2 kairos" class="imagen-promo">
+    </div>
+            </section>
+        </section>
+
+        <section id="servicios" class="revelar">
+            <h2>Nuestros Servicios</h2>
+            <p>Brindamos soluciones integrales con dignidad y respeto absoluto.</p>
+            <div class="lista-minimalista">
+                <p>Cremación</p>
+                <p>Inhumación</p>
+                <p>Traslados</p>
+                <p>Paquetes funerarios</p>
+            </div>
+        </section>
+
+        <section id="ubicacion" class="revelar">
+            <h2>Ubicación</h2>
+            <p>Visítanos en nuestras instalaciones.</p>
+        </section>
+
+        <section id="contacto" class="revelar">
+            <h2>Contáctanos</h2>
+            <p>Estamos disponibles las 24 horas.</p>
+            
+            <form id="formulario-contacto" class="form-minimalista">
+                <input type="text" id="nombre" name="nombre" placeholder="Nombre completo" required>
+                <input type="tel" id="telefono" name="telefono" placeholder="Teléfono" required>
+                <textarea id="mensaje" name="mensaje" rows="3" placeholder="¿Cómo podemos ayudarte?" required></textarea>
+                <button type="submit">Solicitar Información</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="revelar">
+        <p>&copy; 2026 KAIRÓS Funeraria. Todos los derechos reservados.</p>
+
+    </footer>
+        <a href="https://wa.me/525524752899?text=Hola,%20me%20gustaría%20solicitar%20información%20sobre%20sus%20servicios." class="btn-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+        </svg>
+    </a>
+    <script src="logica.js"></script>
+</body>
+</html>
